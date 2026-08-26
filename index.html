@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hotel Booking Confirmation</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
@@ -12,29 +12,57 @@
         <aside class="sidebar">
 
             <div>
-                <div class="logo"></div>
-                <div>
+                <div class="logo"><img src="img/logo.svg"></div>
+
+                <div class="menu-list">
                     <ul>
-                        <li></li>
-                        <li></li>
-                        <li></li>
-                        <li></li>
-                        <li></li>
+                        <li class="dm-sans-bold"><img src="img/icon-bed.svg">Your stay</li>
+                        <li class="dm-sans-bold"><img src="img/icon-house.svg">The House</li>
+                        <li class="dm-sans-bold"><img src="img/icon-pin.svg">Around town</li>
+                        <li class="dm-sans-bold"><img src="img/icon-breakfast-outline.svg">Breakfast</li>
+                        <li class="dm-sans-bold"><img src="img/icon-mail.svg">Messages</li>
                     </ul>
                 </div>
             </div>
 
             <div>
-                <div class="weather"></div>
-                <div class="footer-info"></div>
+                <div class="weather">
+                    <p class="dm-mono">TODAY IN CASIS</p>
+                    <h1 class="fraunces">27°</h1>
+                    <p class="dm-sans">Sunny &middot light breeze</p>
+                </div>
+
+                <div class="footer-info dm-mono">
+                    <p>EST &middot 1987</p>
+                    <p>MAISON SOLEIL &middot 12 RUE DES OLIVIERS &middot CASSIS</p>
+                    <p>2026 MAISON SOLEIL</p>
+                </div>
             </div>
 
         </aside>
 
-        <main>
-            <header class="header"></header>
+        <main class="main">
+            <header class="header">
+
+                <div>
+                    <p class="dm-mono">BOOKING &middot CONFIRMATION</p>
+                </div>
+
+                <div class="header-info">
+                    <div>
+                        <h1 class="fraunces">Bienvenue, <span style="color:var(--Terracotta-600); font-style: italic;">Lucia</span></h1>
+                    </div>
+                    <div>
+                        <button class="button btn-1 dm-sans">Print receipt</button>
+                        <button class="button btn-2 dm-sans">Add to calendar</button>
+                    </div>
+                </div>
+
+            </header>
+
             <section class="hero"></section>
             <section class="cards"></section>
+
         </main>
 
     </div>

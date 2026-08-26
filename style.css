@@ -38,8 +38,35 @@ body{
 
 h1{
     font-family: "Fraunces", serif;
-    font-size: 2rem;
+    font-size: 3rem;
     font-weight:400;
+}
+
+.dm-mono{
+    font-family: "DM Mono", monospace;
+    font-weight: 400;
+    font-size: 0.75rem;
+    color: var(--Neutral-600);
+    letter-spacing: 1px;
+}
+
+.dm-sans{
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    color: var(--Neutral-700);
+    letter-spacing: 0.5px;
+}
+
+.dm-sans-bold{
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    color: var(--Neutral-700);
+    letter-spacing: 0.5px;
+}
+
+.fraunces{
+    font-family: "Fraunces", serif;
+    font-weight: 400;
 }
 
 .container{
@@ -48,4 +75,104 @@ h1{
     justify-content: center;
     width: 100vw;
     height: 100vh;
+    background-color: var(--Neutral-100);
+}
+
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 300px;
+    height: 900px;
+    border-right: 1px solid var(--Neutral-400);
+    padding: 10px;
+}
+
+.logo{
+    padding: 15px 0px 15px 5px;
+    border-bottom: 1px solid var(--Neutral-400);
+}
+
+.logo img{
+    width: 120px;
+    height: auto;
+}
+
+.menu-list{
+    padding-top: 10px;
+}
+
+li{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    list-style: none;
+}
+
+li img{
+    padding-right: 10px;
+}
+
+li:hover{
+    background-color: var(--Neutral-0);
+    border-radius: 10px;
+}
+
+.weather{
+    background-color: var(--Sun-300);
+    padding: 15px;
+    margin: 5px 5px 15px 5px;
+    border-radius: 20px;
+    line-height: 1.5;
+}
+
+.main{
+    width: 1200px;
+    height: 900px;
+}
+
+.footer-info{
+    padding: 15px 15px 0px 15px;
+    border-top: 1px solid var(--Neutral-400);
+}
+
+.footer-info p{
+    padding: 8px 0px;
+}
+
+.header{
+    padding: 40px;
+}
+
+.header-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.button{
+    border-radius: 20px;
+    padding: 10px 15px;
+    margin: 0 10px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.button:hover{
+    opacity: 75%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-1{
+    border: 1.5px solid var(--Neutral-400);
+    background-color: var(--Neutral-100);
+}
+
+.btn-2{
+    border: none;
+    background-color: var(--Neutral-900);
+    color: var(--Neutral-0);
 }
