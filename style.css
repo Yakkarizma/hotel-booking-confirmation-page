@@ -116,6 +116,19 @@ li{
     list-style: none;
 }
 
+.badge{
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    background-color: var(--Terracotta-600);
+    color: var(--Neutral-0);
+    font-size: 11px;
+}
+
 li img{
     padding-right: 10px;
 }
@@ -125,12 +138,32 @@ li:hover{
     border-radius: 10px;
 }
 
+li:active{
+    outline: 2px solid var(--Terracotta-700);
+
+}
+
 .weather{
     background-color: var(--Sun-300);
     padding: 15px;
     margin-bottom: 15px;
     border-radius: 20px;
     line-height: 1.5;
+    position: relative;
+    overflow: hidden;
+}
+
+.weather p,.weather h1 {
+    position: relative;
+    z-index: 2;
+}
+
+.weather img{
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    transform: translate(15%, -30%);
 }
 
 .main{
@@ -165,10 +198,18 @@ li:hover{
     font-size: 15px;
 }
 
-.button,.password button:hover{
+.button:hover,.password button:hover{
     opacity: 65%;
     cursor: pointer;
-    transition: 0.2s;
+    transition: 0.3s;
+}
+
+.button:active{
+    outline: 3px solid var(--Terracotta-700);
+}
+
+.password button:active{
+    outline: 2px solid var(--Terracotta-700);
 }
 
 .btn-1{
