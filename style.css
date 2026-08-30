@@ -34,6 +34,8 @@
 
 body{
     font-size: 14px;
+    min-height: 100vh;
+    background-color: var(--Neutral-100);
 }
 
 h1{
@@ -78,29 +80,52 @@ h2{
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 100vw;
-    height: 100vh;
+    width: 100%;
+    min-height: 100vh;
     background-color: var(--Neutral-100);
 }
 
 .sidebar{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
     width: 300px;
     height: 950px;
     border-right: 1.5px solid var(--Neutral-400);
     padding: 10px;
 }
 
+.sidebar > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+}
+
 .logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     padding: 15px 0px 15px 5px;
     border-bottom: 1.5px solid var(--Neutral-400);
 }
 
-.logo img{
+.logo-img{
     width: 120px;
     height: auto;
+}
+
+.mobile-btn{
+    background-color: var(--Neutral-100);
+    border: 1.5px solid var(--Neutral-400);
+    border-radius: 3px;
+    padding: 3px;
+    cursor: pointer;
+    display: none;
 }
 
 .menu-list{
@@ -201,7 +226,6 @@ li:active{
 .button:hover,.password button:hover{
     opacity: 65%;
     cursor: pointer;
-    transition: 0.3s;
 }
 
 .button:active{
@@ -227,8 +251,8 @@ li:active{
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 1200px;
-    height: auto;
+    width: 100%;
+    height:auto;
 }
 
 .hero-card{
@@ -237,9 +261,11 @@ li:active{
     margin: 15px;
     border-radius: 20px;
 }
+
 .hero-card-1{
     background-color:var(--Neutral-0);
     padding: 20px 30px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
 }
 
 .hero-card-1-header{
@@ -305,6 +331,7 @@ li:active{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
 }
 
 .hero-card-2-header{
@@ -314,11 +341,12 @@ li:active{
     border-top:1.5px dashed var(--Neutral-200);
 }
 
+
 .footer-cards{
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 1200px;
+    width: 100%;
     height: auto;
     padding: 40px;
 }
@@ -326,11 +354,12 @@ li:active{
 .footer-card{
     width: 400px;
     height: 250px;
-    border: 1.5px solid var(--Neutral-200);
+    border: 1.5px solid var(--Neutral-400);
     border-radius: 20px;
     background-color:var(--Neutral-0);
     padding: 20px;
     margin: 10px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
 }
 
 .footer-card-header{
@@ -363,4 +392,89 @@ li:active{
 .header-img{
     display: flex;
     align-items: center;
+}
+
+@media (max-width:1000px){
+    .container{
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        min-height: 100vh;
+        height: auto;
+        width: 100%;
+    }
+    body{
+        font-size: 13px;
+    }
+    h1{
+        font-size: 2rem;
+    }
+    h2{
+        font-size: 1rem;
+    }
+    .sidebar{
+        width: 450px;
+        padding: 0px 20px;
+        height: auto !important;
+        min-height: initial !important;
+        border-right: none;
+    }
+    .sidebar-content{
+        display: none;
+    }
+    .main{
+        width: 500px;
+        height: auto;
+    }
+    .header{
+        padding: 10px 50px 0px 50px;
+    }
+    .header-info{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .header-info h1{
+        text-align: left;
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    .header-info > div:last-child {
+        display: flex;
+        width: 100%;
+        gap: 8px;
+        flex-wrap: nowrap;
+    }
+    .button {
+        flex: 1 1 0;
+        margin: 0;
+        min-width: 0;
+    }
+    .hero,.footer-cards{
+        flex-direction:column ;
+    }
+    .hero-card{
+        width: 400px;
+        height: 450px;
+    }
+    .hero-card-1,.hero-card-2{
+        padding: 20px 25px;
+    }
+    .hero-card-1-prices p{
+        font-size: 14px;
+    }
+    .hero-card-1-dates{
+        padding: 15px 0px;
+    }
+    .hover{
+        display: none;
+    }
+    .mobile-btn{
+        display: block;
+    }
+    .footer-cards{
+        padding: 0px;
+    }
+    .footer-card{
+        padding: 15px;
+    }
 }
